@@ -1,22 +1,23 @@
 # Hi, I'm Abdulrahman Sirelkhatim 👋
 
-## Medical Graduate · Health Data Scientist · First-Generation Medical Graduate
+## Medical Graduate · Health Data Analyst · Medical Trainer · Organizational Leader
 
-I'm a recently graduated doctor (MBBS, Sudan University of Science and Technology, 2026) who spent the last three years
-at the intersection of medicine and data science. I analyse clinical research data, build tools that solve real
-organisational problems, and am currently developing an independent research project on AI diagnostic tools for
-African neuroimaging data.
+I'm a first-generation medical graduate (MBBS, Sudan University of Science and Technology, 2026) who spent the last
+three years at the intersection of medicine and data. I analyse clinical research data, build tools that solve real
+organisational problems, train health workers and students, and have written a research proposal on AI diagnostic
+tools for African neuroimaging data.
 
 I believe the most important problems in healthcare aren't solved by more technology — they're solved by people who
 understand both the clinical reality and the technical tools. That's the gap I'm trying to occupy.
 
 ---
 
-## 🔬 Current Projects
+## 🔬 Featured Work
 
 **African Neuroimaging AI** · [View Repository](https://github.com/abdoalsir/african-neuroimaging-ai)
-> Evaluating deep learning brain tumour classification performance on African neuroimaging data with Grad-CAM
-explainability and offline mobile deployment. Addresses a documented gap: no published study has evaluated
+> Research proposal (completed; execution pending): evaluating deep learning brain tumour classification performance on
+African neuroimaging data with Grad-CAM explainability and offline mobile deployment. Addresses a documented gap:
+no published study has evaluated
 Western-trained classification models on low-field African MRI data.
 
 **Health Data Analysis Portfolio** · [View All Repositories](https://github.com/abdoalsir?tab=repositories)
@@ -58,33 +59,33 @@ methodology, code, and visualisations.
 |---|-------|--------|------|
 | 12 | [Knowledge, Attitudes, and Practices Toward Non-Communicable Diseases — University of Gezira Medical Students](https://github.com/abdoalsir/ncd-kap-ugezira-2026) | Clinical Master | 2026 |
 | 13 | [Irritable Bowel Syndrome and Its Effect on Academic Performance — Omdurman Islamic University](https://github.com/abdoalsir/ibs-academic-performance-oiu-2025) | MBBS | 2026 |
+| 14 | [Stroke Knowledge, Attitudes, and Practices Among the Sudanese Population — Khartoum](https://github.com/abdoalsir/stroke-kap-sudan-2025) | MBBS | 2025 |
 
 ### Medical Education Research
 
 | # | Study | Degree | Year |
 |---|-------|--------|------|
-| 14 | [Effect of ChatGPT Use on Learning and Academic Performance — Medical Students](https://github.com/abdoalsir/chatgpt-academic-performance) | MBBS | 2025 |
-| 15 | [Impact of High Tuition Fees on Academic Performance — Omdurman Islamic University](https://github.com/abdoalsir/tuition-impact-academic-performance-oiu-2025) | MBBS | 2026 |
-| 16 | [Motivations for Choosing Medicine and Psychological Effects on Medical Students](https://github.com/abdoalsir/medicine-motivations-oiu-2025) | MBBS | 2026 |
-| 17 | [Impact of the Sudan War on Life Priorities of Medical Students — Survival, Migration, and Academic Pursuit](https://github.com/abdoalsir/war-academics-oiu-2025-) | MD | 2025 |
-| 18 | Impact of Short-Form Video Platforms on Attention Span and Academic Procrastination — SUST | MBBS | 2026 |
+| 15 | [Effect of ChatGPT Use on Learning and Academic Performance — Medical Students](https://github.com/abdoalsir/chatgpt-academic-performance) | MBBS | 2025 |
+| 16 | [Impact of High Tuition Fees on Academic Performance — Omdurman Islamic University](https://github.com/abdoalsir/tuition-impact-academic-performance-oiu-2025) | MBBS | 2026 |
+| 17 | [Motivations for Choosing Medicine and Psychological Effects on Medical Students](https://github.com/abdoalsir/medicine-motivations-oiu-2025) | MBBS | 2026 |
+| 18 | [Impact of the Sudan War on Life Priorities of Medical Students — Survival, Migration, and Academic Pursuit](https://github.com/abdoalsir/war-academics-oiu-2025-) | MD | 2025 |
 | 19 | [The Impact of Conflict Zones on Medical Students at Omdurman Islamic University: A Case Study of Dengue Fever — 2025](https://github.com/abdoalsir/conflict-dengue-medical-students-oiu-2025) | MBBS | 2026 |
 | 20 | [Barriers Influencing Postgraduate Career Decisions Among Ophthalmology Residents and Ophthalmologists in Sudan](https://github.com/abdoalsir/ophthalmology-career-decisions-sudan-2025) | MD | 2025 |
+| 21 | [Reading Comprehension by Cultural Familiarity, QAR Type and Background Knowledge](https://github.com/abdoalsir/reading-comprehension-qar-culture-2026) | — | 2026 |
 
 ### Maternal, Child & Reproductive Health
 
 | # | Study | Degree | Year |
 |---|-------|--------|------|
-| 21 | [Family Planning Among Married Women of Reproductive Age — Kassala City](https://github.com/abdoalsir/family-planning-married-women-kassala-2025-) | MD | 2026 |
-| 22 | [Community Awareness of Well-Baby Clinic Services — Al-Kamleen Locality, Al-Gazira State](https://github.com/abdoalsir/wellbaby-kap-alkamleem-gezira-2026) | Clinical Master | 2026 |
+| 22 | [Family Planning Among Married Women of Reproductive Age — Kassala City](https://github.com/abdoalsir/family-planning-married-women-kassala-2025-) | MD | 2026 |
+| 23 | [Community Awareness of Well-Baby Clinic Services — Al-Kamleen Locality, Al-Gazira State](https://github.com/abdoalsir/wellbaby-kap-alkamleem-gezira-2026) | Clinical Master | 2026 |
 
 ### Healthcare Access & Systems
 
 | # | Study | Degree | Year |
 |---|-------|--------|------|
-| 23 | [Patient Satisfaction in Primary Healthcare Settings During the War in Sudan — Eleskan75 Centre](https://github.com/abdoalsir/patient-satisfaction-eleskan75-2025) | MD | 2025 |
-| 24 | [Knowledge, Attitudes, and Practices Toward Telemedicine Among Primary Healthcare Physicians in Sudan](https://github.com/abdoalsir/telemedicine-kap-phc-physicians-sudan-2026) | Clinical Master | 2026 |
-| 25 | QSAR Analysis and Molecular Docking of Pyrrole-Benzoate Derivatives as Anti-Tuberculosis Drug Candidates | Pharmacy | 2026 |
+| 24 | [Patient Satisfaction in Primary Healthcare Settings During the War in Sudan — Eleskan75 Centre](https://github.com/abdoalsir/patient-satisfaction-eleskan75-2025) | MD | 2025 |
+| 25 | [Knowledge, Attitudes, and Practices Toward Telemedicine Among Primary Healthcare Physicians in Sudan](https://github.com/abdoalsir/telemedicine-kap-phc-physicians-sudan-2026) | Clinical Master | 2026 |
 
 > **Thesis defence presentations** for 11 of these studies are available in [Google Drive](https://drive.google.com/drive/folders/1-irrFo4RHEPPAnktyGTrFWLTLPqpm1gH?usp=drive_link).
 
@@ -112,7 +113,7 @@ Chi-square · ANOVA · Sensitivity/Specificity · ROC curves · Longitudinal ana
 
 ## 🎓 Education & Certifications
 
-- **MBBS** — Sudan University of Science and Technology (2018–2026) · GPA 3.2/4.0 (Honors) · Rank 22/127
+- **MBBS** — Sudan University of Science and Technology (2018–2026) · CGPA 3.24/4.0 · Rank 22/127
 - **Certificate in Computer & Data Science** — MIT Emerging Talent Programme (2024–2025)
 - **IBM Data Science Professional Certificate** — Coursera (2024)
 - **DeepLearning.AI Mathematics for Machine Learning and Data Science** — Coursera (2025)
@@ -130,8 +131,8 @@ led the university's medical students' association as Secretary General and late
 organisational software from scratch, and delivered 25 research data analysis projects for clients across Sudan while
 supporting my family through displacement.
 
-I am currently building an independent research project on AI diagnostic tools for African neuroimaging data — a gap
-that is documented in the literature but almost entirely unaddressed. My background as a clinician who has worked in
+I have completed a research proposal on AI diagnostic tools for African neuroimaging data — a gap that is documented in
+the literature but almost entirely unaddressed. My background as a clinician who has worked in
 Sudan's health system gives me a perspective on this problem that purely computational researchers don't have.
 
 ---
