@@ -118,7 +118,7 @@ Chi-square · ANOVA · Sensitivity/Specificity · ROC curves · Longitudinal ana
 
 ## 🎓 Education & Certifications
 
-- **MBBS** - Sudan University of Science and Technology (2018–2026) · CGPA 3.24/4.0 · Rank 22/127
+- **MBBS** - Sudan University of Science and Technology (2018–2026) · CGPA 3.24/4.0 · Rank 20/127
 - **Certificate in Computer & Data Science** - MIT Emerging Talent Programme (2024–2025)
 - **IBM Data Science Professional Certificate** - Coursera (2024)
 - **DeepLearning.AI Mathematics for Machine Learning and Data Science** - Coursera (2025)
